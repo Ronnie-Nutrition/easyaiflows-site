@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keyless Privacy Policy</title>
+<meta name="description" content="What the Keyless Mac app does and doesn't do with your data. Your voice is transcribed on your Mac and never uploaded.">
+<link rel="canonical" href="https://easyaiflows.com/keyless/privacy/">
+<link rel="icon" href="/keyless/keyless-icon.png" type="image/png">
+<style>
+  :root{--bg:#faf7f3;--cream:#f3ebdf;--ink:#1a1614;--soft:#4a3f38;--terra:#c8533e;--border:#e4dccd}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  a{color:var(--terra)}
+  header.top{padding:18px 0;border-bottom:1px solid var(--border)}
+  header.top a{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700}
+  header.top img{width:32px;height:32px;border-radius:8px}
+  main{padding:48px 0 64px}
+  h1{font-size:38px;line-height:1.15;margin:0 0 4px}
+  .updated{color:#8a7f76;font-size:15px;margin:0 0 28px}
+  h2{font-size:23px;margin:36px 0 10px}
+  p,li{color:var(--soft)}
+  .summary{background:var(--cream);border-radius:14px;padding:20px 24px}
+  .summary ul{margin:8px 0 0;padding-left:20px}
+  table{width:100%;border-collapse:collapse;font-size:16px;margin:8px 0}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--border);vertical-align:top}
+  th{color:var(--ink)}
+  td{color:var(--soft)}
+  code{background:#fff;border:1px solid var(--border);border-radius:5px;padding:1px 5px;font-size:14px}
+  footer{padding:28px 0 48px;text-align:center;font-size:14px;color:var(--soft);border-top:1px solid var(--border)}
+  footer a{margin:0 8px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="/keyless/"><img src="/keyless/keyless-icon.png" alt="">Keyless</a></div></header>
+
+<main class="wrap">
+  <h1>Keyless Privacy Policy</h1>
+  <p class="updated">Last updated: November 30, 2026</p>
+
+  <p>Keyless is a Mac dictation app made by Ronnie Craig (EasyAiFlows, a sole proprietorship in Pearland, Texas). This policy covers the Keyless app. It's short because the app collects very little.</p>
+
+  <div class="summary">
+    <strong>The short version</strong>
+    <ul>
+      <li>Your voice is turned into text on your Mac. Audio is never uploaded and never saved to disk.</li>
+      <li>The app has no analytics, no tracking, no ads and no crash reporting.</li>
+      <li>The app only connects to the internet to download the speech model once and to check your license key with Gumroad.</li>
+      <li>I never see what you dictate.</li>
+    </ul>
+  </div>
+
+  <h2>Your voice and your words</h2>
+  <p>Keyless only listens while you hold the dictation shortcut. The audio is kept in memory and passed to a speech model (whisper.cpp) that runs on your own Mac. The audio is discarded after it is transcribed. It is not uploaded anywhere and not written to disk.</p>
+  <p>The text is typed into the app you're using. If <strong>History</strong> is on (it is by default), your past dictations are saved on your Mac in <code>~/Library/Application Support/Keyless/history.json</code>. You can turn History off or clear it in Keyless Settings at any time.</p>
+  <p>Keyless keeps a technical log on your Mac (<code>~/Library/Logs/Keyless/keyless.log</code>) to help with troubleshooting. It records timings and how many characters were transcribed, never the words themselves. It stays on your Mac unless you choose to send it to me.</p>
+  <p>Your settings, custom words and replacements are stored on your Mac in the app's preferences.</p>
+
+  <h2>When Keyless goes online</h2>
+  <table>
+    <tr><th>What</th><th>When</th><th>What is sent</th></tr>
+    <tr><td>Speech model download from Hugging Face (huggingface.co)</td><td>Once, on first launch, or when you pick a different model</td><td>A normal file download request. Like any website, Hugging Face can see your IP address.</td></tr>
+    <tr><td>License check with Gumroad (api.gumroad.com)</td><td>When you activate, then about once a week</td><td>Your license key and the Keyless product ID. Nothing about your dictations.</td></tr>
+  </table>
+  <p>If Keyless can't reach Gumroad, it keeps working. A license is only turned off when Gumroad clearly reports the purchase was refunded, disputed or disabled.</p>
+
+  <h2>Your license</h2>
+  <p>When you activate, Gumroad confirms the key and returns the email address it was bought with. Keyless stores the key, that email and an anonymous ID for your Mac in your Mac's Keychain. The Mac ID is a one-way scrambled (hashed) version of your Mac's hardware ID. It is used so that reinstalling on the same Mac doesn't use up one of your 3 activations. It is never sent anywhere.</p>
+
+  <h2>Buying Keyless</h2>
+  <p>Payments are handled by <a href="https://gumroad.com/privacy">Gumroad</a>. I never see your card details. Gumroad shares your name and email with me so I can deliver the app, provide support and process refunds. I don't sell or rent this information, and I only email you about Keyless (for example, a new version or a support reply).</p>
+
+  <h2>This website</h2>
+  <p>The Keyless pages on easyaiflows.com use no analytics, cookies or tracking pixels. When you click a buy button you go to Gumroad, which has its own <a href="https://gumroad.com/privacy">privacy policy</a>. The rest of easyaiflows.com is covered by the <a href="/privacy/">EasyAiFlows privacy policy</a>.</p>
+
+  <h2>Deleting your data</h2>
+  <p>To remove everything Keyless stored on your Mac, delete the app, the <code>~/Library/Application Support/Keyless</code> folder and the <code>~/Library/Logs/Keyless</code> folder. To have your purchase record removed, or to ask any question about this policy, email <a href="mailto:ronnie@easyaiflows.com">ronnie@easyaiflows.com</a>.</p>
+
+  <h2>Children</h2>
+  <p>Keyless is not directed at children under 13, and I don't knowingly collect information from them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date. If an update ever makes the app send more data than described here, the policy will say so before that version is released.</p>
+</main>
+
+<footer><div class="wrap">Keyless by Ronnie Craig · <a href="/keyless/">Keyless home</a><a href="mailto:ronnie@easyaiflows.com">ronnie@easyaiflows.com</a></div></footer>
+</body>
+</html>
