@@ -24,7 +24,7 @@ for page in ["grader", "pricing", "perfect-pitch", "perfect-pitch-kit", "nonprof
 
 # champions/ is a mockup and is noindex — deliberately not listed.
 for d in ["assistant", "kolab", "operator-kit", "inner-circle", "class",
-          "privacy", "terms", "keyless", "keyless/privacy"]:
+          "privacy", "terms", "keyless", "keyless/privacy", "tap-to-meet"]:
     if os.path.isfile(os.path.join(ROOT, d, "index.html")):
         entries.append((f"/{d}/", f"{d}/index.html"))
 
