@@ -465,3 +465,15 @@ footer ul li { margin-bottom: 0.5rem; }
 
   .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
 }
+
+/* ── "What do you need help with?" boxes (12/18/2026) ── */
+.help-card { display: flex; flex-direction: column; }
+.help-card .help-list { list-style: none; margin: 0.5rem 0 1.5rem; padding: 0; }
+.help-card .help-list li { padding: 0.3rem 0 0.3rem 1.5rem; position: relative; color: var(--gray-600); }
+.help-card .help-list li::before { content: '->'; position: absolute; left: 0; color: var(--cyan); font-weight: 600; }
+.help-actions { margin-top: auto; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.help-cta { padding: 0.7rem 1.4rem; font-size: 1rem; border: 2px solid transparent; line-height: 1.4; }
+.help-see { color: var(--navy); border: 2px solid var(--navy); background: transparent; }
+.help-see:hover { background: var(--navy); color: var(--white); }
+.help-new { display: inline-block; vertical-align: middle; margin: 0 0.35rem 0.2rem 0; padding: 0.15rem 0.55rem;
+  border-radius: 999px; background: var(--cyan); color: var(--white); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; }

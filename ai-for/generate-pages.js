@@ -60,7 +60,7 @@ const industries = [
       { number: "4", label: "POS systems supported out of the box" }
     ],
     faqs: [
-      { q: "Can AI take phone orders for my restaurant?", a: "Yes. AI voice assistants can answer calls, take orders, handle modifications, and process payments — all without a human. They work 24/7 and never get overwhelmed during rush hours." },
+      { q: "Can AI help my restaurant take more orders?", a: "Yes, through online ordering and text instead of a phone robot. Customers order from your website or a text link, orders go straight to your team, and a person handles anything unusual." },
       { q: "How does AI help with restaurant marketing?", a: "AI automates social media posting, email/text campaigns, and customer re-engagement. It can send birthday offers, weekly specials, and win-back messages to customers who haven't visited in 30+ days." },
       { q: "Will AI automation work with my existing POS system?", a: "Most AI tools integrate with popular POS systems like Square, Toast, Clover, and Lightspeed. Custom integrations are also possible for any system with an API." }
     ]
@@ -88,7 +88,7 @@ const industries = [
       { number: "3", label: "Seasonal campaigns run for you" }
     ],
     faqs: [
-      { q: "Can AI answer calls for my HVAC business?", a: "Yes. AI voice assistants handle inbound calls 24/7 — they can describe your services, give estimates, book appointments, and dispatch techs. You never miss a lead again." },
+      { q: "Can AI help me stop losing leads while my techs are on jobs?", a: "Yes. When someone fills out your form or sends a message, they get a fast reply with a booking link, and follow-up keeps going until they book or say stop. Nobody has to put down a tool to answer." },
       { q: "How does AI help HVAC companies during slow seasons?", a: "AI automates seasonal email/text campaigns targeting past customers for tune-ups, filter changes, and maintenance plans. It also runs referral campaigns and sends reminders to customers whose systems are aging." },
       { q: "Is this worth it for a small HVAC company?", a: "Especially for small companies. One missed call can cost $500-$2,000 in lost revenue. AI answering alone pays for itself in the first week for most HVAC businesses." }
     ]
@@ -414,7 +414,7 @@ const industries = [
       { icon: "&#127793;", title: "Seasonal Marketing Doesn't Happen", desc: "Spring cleanup, fall aeration, holiday lighting — you know you should market these, but you're too busy working." }
     ],
     automations: [
-      { icon: "&#129302;", title: "AI Lead Capture & Response", desc: "AI answers calls and texts 24/7, collects property details, and provides instant ballpark estimates based on square footage and service type." },
+      { icon: "&#129302;", title: "AI Lead Capture & Response", desc: "AI replies to texts and web inquiries 24/7, collects property details, and provides instant ballpark estimates based on square footage and service type." },
       { icon: "&#128197;", title: "Crew Scheduling & Route Optimization", desc: "AI schedules crews by zone, optimizes daily routes, and handles reschedules due to weather — all automatically." },
       { icon: "&#127793;", title: "Seasonal Campaign Automation", desc: "AI runs seasonal service campaigns to your customer list — spring cleanup in March, aeration in fall, holiday lighting in November. Revenue stays consistent." }
     ],
