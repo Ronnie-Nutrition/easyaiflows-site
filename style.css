@@ -99,7 +99,7 @@ nav .container {
   text-decoration: none;
 }
 
-.nav-logo img { height: 40px; }
+.nav-logo img { height: 44px; width: 44px; }
 .nav-logo span { font-size: 1.3rem; font-weight: 700; color: var(--navy); }
 
 .nav-links { display: flex; gap: 2rem; align-items: center; }

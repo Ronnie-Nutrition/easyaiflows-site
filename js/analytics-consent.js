@@ -34,11 +34,20 @@
     panel.hidden = true;
     if (value === 'denied' && loaded) location.reload();
   }
+  var css = document.createElement('style');
+  css.textContent = '.eaf-consent{position:fixed;bottom:12px;left:12px;right:12px;z-index:10000;max-width:520px;padding:14px 16px;background:#fff;color:#172033;border:1px solid #64748b;border-radius:10px;box-shadow:0 3px 18px #0003;font:15px/1.45 system-ui,sans-serif}'
+    + '.eaf-consent p{margin:0 0 10px;color:#172033;font:inherit}.eaf-consent a{color:#0E7490}'
+    + '.eaf-consent-btns{display:flex;gap:8px}'
+    + '.eaf-consent button{flex:1;padding:9px 12px;border:1px solid #475569;background:#fff;color:#172033;border-radius:6px;cursor:pointer;font:600 15px system-ui,sans-serif}'
+    + '.eaf-consent button:hover{background:#F1F5F9}.eaf-consent button:focus-visible{outline:3px solid #F59E0B;outline-offset:2px}'
+    + '@media (max-width:600px){.eaf-consent{left:8px;right:8px;bottom:8px;padding:10px 12px;font-size:13.5px}.eaf-consent p{margin-bottom:8px}.eaf-consent button{padding:8px;font-size:14px}}';
+  document.head.appendChild(css);
   var panel = document.createElement('section');
+  panel.className = 'eaf-consent';
   panel.setAttribute('aria-label', 'Analytics preferences');
-  panel.style.cssText = 'position:fixed;bottom:12px;left:12px;right:12px;z-index:10000;max-width:620px;padding:18px;background:#fff;color:#172033;border:1px solid #64748b;border-radius:8px;box-shadow:0 3px 18px #0003;font:16px/1.5 system-ui';
-  panel.innerHTML = '<p style="margin:0 0 12px">Allow analytics to help us understand which guides lead to strategy calls? This enables Google Analytics and adds guide information to booking links. You can book without allowing analytics. <a href="/privacy/">Privacy policy</a></p>';
-  ['Allow analytics','Decline analytics'].forEach(function (label, index) { var b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.style.cssText='padding:10px;margin:4px;border:1px solid #475569;background:#fff;color:#172033;border-radius:4px;cursor:pointer'; b.onclick = function () { save(index === 0 ? 'granted' : 'denied'); }; panel.appendChild(b); });
+  panel.innerHTML = '<p>Can we use Google Analytics and note which guide you came from when you book a call? Booking works either way. <a href="/privacy/">Privacy policy</a></p>';
+  var row = document.createElement('div'); row.className = 'eaf-consent-btns'; panel.appendChild(row);
+  ['Allow analytics','Decline'].forEach(function (label, index) { var b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.onclick = function () { save(index === 0 ? 'granted' : 'denied'); }; row.appendChild(b); });
   var settings = document.createElement('button'); settings.type='button'; settings.textContent='Analytics preferences'; settings.style.cssText='display:block;margin:16px auto;padding:8px'; settings.onclick=function(){panel.hidden=false;panel.querySelector('button').focus();};
   document.body.appendChild(panel); document.body.appendChild(settings); panel.hidden = choice !== null;
   if (choice === 'denied') { try { sessionStorage.removeItem('eaf_campaign_v1'); sessionStorage.removeItem('eaf_tutorial_v1'); } catch (_) {} }
