@@ -477,3 +477,7 @@ footer ul li { margin-bottom: 0.5rem; }
 .help-see:hover { background: var(--navy); color: var(--white); }
 .help-new { display: inline-block; vertical-align: middle; margin: 0 0.35rem 0.2rem 0; padding: 0.15rem 0.55rem;
   border-radius: 999px; background: var(--cyan); color: var(--white); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; }
+
+/* Buttons: navy text on cyan = 6.8:1 (white was 2.3:1). Matches /style.css, 12/18/2026 */
+.btn-primary, .btn-primary:hover, .nav-links a.btn-primary, .nav-links a.btn-primary:hover { color: var(--navy-dark); }
+.btn-primary:hover { background: #26C6DA; }

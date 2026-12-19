@@ -310,3 +310,7 @@ footer a { color: var(--cyan); text-decoration: none; }
   .article-header h1 { font-size: 1.8rem; }
   .article-body { padding: 2rem 1rem 3rem; }
 }
+
+/* Buttons: navy text on cyan = 6.8:1 (white was 2.3:1). Matches /style.css, 12/18/2026 */
+.btn-primary, .btn-primary:hover, .nav-links a.btn-primary, .nav-links a.btn-primary:hover { color: var(--navy-dark); }
+.btn-primary:hover { background: #26C6DA; }

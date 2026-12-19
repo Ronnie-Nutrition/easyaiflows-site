@@ -747,10 +747,9 @@ ${faqSchema}
       <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">&#9776;</button>
       <div class="nav-links">
         <a href="/#services">Services</a>
-        <a href="/ai-for/">Industries</a>
-        <a href="/blog/">Blog</a>
-        <a href="/grader" class="btn btn-outline" style="border-color:var(--cyan);color:var(--cyan)">AI Grader</a>
-        <a href="https://api.leadconnectorhq.com/widget/form/PQwWIbbL5y2v0pBMn3Oe" class="btn btn-primary" target="_blank">Book a Call</a>
+        <a href="/#how-it-works">How It Works</a>
+        <a href="/#about">About</a>
+        <a href="https://api.leadconnectorhq.com/widget/bookings/easyaiflows-ai-strategy-call" class="btn btn-primary" target="_blank" rel="noopener">Book a Call</a>
       </div>
     </div>
   </nav>
