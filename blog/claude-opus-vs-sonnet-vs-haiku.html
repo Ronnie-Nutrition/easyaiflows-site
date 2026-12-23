@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script defer src="/js/analytics-consent.js"></script>
+  <script defer src="/js/inquiry-tracking.js"></script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Opus vs Sonnet vs Haiku: Which Model Does Your Business Need?</title>
+  <meta name="description" content="Claude ships as three model tiers, not one. Here's what Opus, Sonnet, and Haiku are actually each built for, and how to pick the right one instead of defaulting to the biggest model for everything.">
+  <link rel="stylesheet" href="blog-style.css">
+  <link rel="icon" href="../logo.png" type="image/png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What's the difference between Claude Opus, Sonnet, and Haiku?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They're three tiers of the same model family, not different products. Opus is the most capable tier, built for the hardest reasoning and the most complex work. Sonnet is the balanced tier — strong capability at faster speed and lower cost, and the default choice for most day-to-day work. Haiku is the fastest and cheapest tier, built for simple, high-volume tasks where speed matters more than depth."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should a small business just always use the most powerful model?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No — that's the most common mistake. Running every task, including simple ones, on the top-tier model burns through usage limits and budget faster for no real benefit on easy work. Matching the model to the task (a fast, cheap model for simple lookups and replies, a heavier model for genuinely hard reasoning) stretches both your usage allowance and your money much further."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Claude model is best for customer-facing automation, like answering texts or emails?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For most customer-facing automation — answering a missed-call text, replying to a routine inquiry, confirming a booking — the mid-tier (Sonnet) model is usually the right balance of quality and speed. The fastest tier (Haiku) can handle very simple, templated replies at lower cost, while the top tier (Opus) is overkill unless the conversation requires complex judgment calls."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do the exact model names and versions matter for this decision?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The specific version numbers change over time as Anthropic releases updates, but the three-tier structure — a top-capability tier, a balanced tier, and a fast/cheap tier — has stayed consistent. What matters for picking the right one is matching task difficulty to tier, not memorizing whichever version number is current."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Claude Opus vs Sonnet vs Haiku: Which Model Does Your Business Need?",
+    "description": "What each Claude model tier is actually built for, and how to pick the right one for a business automation instead of defaulting to the biggest model.",
+    "author": { "@type": "Person", "name": "Ronnie Craig", "url": "https://easyaiflows.com" },
+    "publisher": { "@type": "Organization", "name": "EasyAiFlows", "url": "https://easyaiflows.com" },
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23"
+  }
+  </script>
+  <link rel="canonical" href="https://easyaiflows.com/blog/claude-opus-vs-sonnet-vs-haiku.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EasyAiFlows">
+  <meta property="og:url" content="https://easyaiflows.com/blog/claude-opus-vs-sonnet-vs-haiku.html">
+  <meta property="og:title" content="Claude Opus vs Sonnet vs Haiku: Which Model Does Your Business Need?">
+  <meta property="og:description" content="Claude ships as three model tiers, not one. Here's what Opus, Sonnet, and Haiku are actually each built for, and how to pick the right one instead of defaulting to the biggest model for everything.">
+  <meta property="og:image" content="https://easyaiflows.com/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EasyAiFlows — AI automation for entrepreneurs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Claude Opus vs Sonnet vs Haiku: Which Model Does Your Business Need?">
+  <meta name="twitter:description" content="Claude ships as three model tiers, not one. Here's what Opus, Sonnet, and Haiku are actually each built for, and how to pick the right one instead of defaulting to the biggest model for everything.">
+  <meta name="twitter:image" content="https://easyaiflows.com/images/og-image.png">
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="../" class="nav-logo">
+        <img src="/images/logo-mark.png" alt="">
+        <span>EasyAiFlows</span>
+      </a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">&#9776;</button>
+      <div class="nav-links">
+        <a href="/#services">Services</a>
+        <a href="/#how-it-works">How It Works</a>
+        <a href="/#about">About</a>
+        <a href="https://api.leadconnectorhq.com/widget/bookings/easyaiflows-ai-strategy-call" class="btn btn-primary" target="_blank" rel="noopener">Book a Call</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="container">
+      <span class="tag">AI Explained</span>
+      <h1>Claude Opus vs Sonnet vs Haiku: Which Model Does Your Business Need?</h1>
+      <p class="article-meta">By Ronnie Craig &bull; December 23, 2026 &bull; 6 min read</p>
+    </div>
+  </header>
+
+  <article class="article-body">
+
+    <p>People ask me this a lot once they realize Claude isn't one single model: "which one should I actually be using?" The honest answer is that most businesses don't need to pick just one — different tasks inside the same workflow call for different tiers. Here's what each one is actually built for, so you can stop defaulting to whichever name sounds biggest.</p>
+
+    <div class="takeaway-box">
+      <p><strong>The short answer:</strong> <strong>Opus</strong> is the top-capability tier for genuinely hard reasoning. <strong>Sonnet</strong> is the balanced tier most day-to-day work should run on. <strong>Haiku</strong> is the fast, cheap tier for simple, high-volume tasks. Matching the tier to the task — not always reaching for the biggest one — is what actually saves time and money.</p>
+    </div>
+
+    <h2>What each tier is built for</h2>
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Tier</th>
+          <th>Built for</th>
+          <th>Trade-off</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Opus</strong></td>
+          <td>The hardest reasoning, multi-step planning, and work where getting it exactly right matters more than getting it fast</td>
+          <td>Slower and more expensive per task than the other tiers</td>
+        </tr>
+        <tr>
+          <td><strong>Sonnet</strong></td>
+          <td>The balanced middle ground — strong reasoning at a speed and cost that works for most day-to-day business tasks</td>
+          <td>The right default for most automation, but not the top choice for the hardest edge cases</td>
+        </tr>
+        <tr>
+          <td><strong>Haiku</strong></td>
+          <td>Fast, simple, high-volume work — short replies, quick lookups, templated responses</td>
+          <td>Not built for deep reasoning or complex judgment calls</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Why "just use the biggest one" is the wrong instinct</h2>
+    <p>It feels safe to run everything on the top-tier model — if it's the most capable, why not use it everywhere? In practice this backfires two ways. First, it costs more and runs slower for tasks that didn't need the extra reasoning in the first place. Second, on a usage-limited plan, burning your heaviest model on simple work eats your allowance faster, leaving less room for the tasks that actually need it. A quick FAQ reply and a complex multi-step research task aren't the same job, and they shouldn't run on the same tier by default.</p>
+
+    <h2>How to match the tier to the task</h2>
+    <ul>
+      <li><strong>Simple, repetitive, high-volume:</strong> short customer replies, basic data lookups, formatting a message — the fast/cheap tier (Haiku) handles this well and keeps costs down at volume.</li>
+      <li><strong>Most day-to-day business automation:</strong> answering a missed-call text, drafting a follow-up, summarizing a call, handling a routine booking confirmation — the balanced tier (Sonnet) is usually the right call. This is where most of a small business's AI automation actually lives.</li>
+      <li><strong>Genuinely hard problems:</strong> complex multi-step planning, reasoning through an ambiguous or high-stakes decision, work where a mistake is costly — the top tier (Opus) earns its slower speed and higher cost here.</li>
+    </ul>
+
+    <h2>What this looks like in a real automation</h2>
+    <p>A lot of the systems I build mix tiers inside the same workflow. A missed-call text-back might run on the balanced tier for the conversation itself, while a nightly summary that has to reconcile a messier set of signals across a whole week runs on the top tier. The point isn't to standardize on one model — it's to let the task decide, so you're not overpaying for simple work or underpowering the hard work.</p>
+
+    <div class="takeaway-box"><p><strong>Bottom line:</strong> three tiers, not one model. Haiku for fast and simple, Sonnet for most everyday work, Opus for the genuinely hard problems. Pick by task, not by habit.</p></div>
+
+    <p style="font-size:.95rem;color:var(--gray-400,#94A3B8);">Note: exact model names and version numbers change as Anthropic releases updates. The three-tier structure described here has stayed consistent across versions — check Anthropic's own documentation for whichever specific models are current.</p>
+
+    <!-- FAQ -->
+    <div class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.classList.toggle('active');this.nextElementSibling.classList.toggle('active')">
+          What's the difference between Claude Opus, Sonnet, and Haiku?
+        </button>
+        <div class="faq-answer">
+          They're three tiers of the same model family, not different products. Opus is the most capable tier, built for the hardest reasoning and the most complex work. Sonnet is the balanced tier — strong capability at faster speed and lower cost, and the default choice for most day-to-day work. Haiku is the fastest and cheapest tier, built for simple, high-volume tasks where speed matters more than depth.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.classList.toggle('active');this.nextElementSibling.classList.toggle('active')">
+          Should a small business just always use the most powerful model?
+        </button>
+        <div class="faq-answer">
+          No — that's the most common mistake. Running every task, including simple ones, on the top-tier model burns through usage limits and budget faster for no real benefit on easy work. Matching the model to the task (a fast, cheap model for simple lookups and replies, a heavier model for genuinely hard reasoning) stretches both your usage allowance and your money much further.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.classList.toggle('active');this.nextElementSibling.classList.toggle('active')">
+          Which Claude model is best for customer-facing automation, like answering texts or emails?
+        </button>
+        <div class="faq-answer">
+          For most customer-facing automation — answering a missed-call text, replying to a routine inquiry, confirming a booking — the mid-tier (Sonnet) model is usually the right balance of quality and speed. The fastest tier (Haiku) can handle very simple, templated replies at lower cost, while the top tier (Opus) is overkill unless the conversation requires complex judgment calls.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.classList.toggle('active');this.nextElementSibling.classList.toggle('active')">
+          Do the exact model names and versions matter for this decision?
+        </button>
+        <div class="faq-answer">
+          The specific version numbers change over time as Anthropic releases updates, but the three-tier structure — a top-capability tier, a balanced tier, and a fast/cheap tier — has stayed consistent. What matters for picking the right one is matching task difficulty to tier, not memorizing whichever version number is current.
+        </div>
+      </div>
+    </div>
+
+    <div class="article-cta">
+      <h3>Want this picked correctly for you instead of guessing?</h3>
+      <p>The Builders' Inner Circle teaches the workflows that make AI fast, focused, and genuinely useful — one short build a week. $4.99/mo, cancel anytime.</p>
+      <a href="https://easyaiflows.com/inner-circle/" class="btn btn-primary">Join the Builders' Inner Circle &rarr;</a>
+    </div>
+
+    <!-- Free weekly build — email capture -->
+    <div id="eafCapture" style="margin:2.5rem 0;padding:1.6rem 1.4rem;border-radius:14px;background:linear-gradient(135deg,#1B3A6B,#122a4f);color:#fff;text-align:center">
+      <h3 style="margin:0 0 .4rem;font-size:1.25rem;color:#fff">Get one free AI build in your inbox 🔨</h3>
+      <p style="margin:0 0 1rem;color:rgba(255,255,255,.85);font-size:.95rem">The exact 10-minute build my paid members start with — free. No spam, unsubscribe anytime.</p>
+      <div style="display:flex;gap:.5rem;max-width:420px;margin:0 auto;flex-wrap:wrap;justify-content:center">
+        <input type="email" id="eafCapEmail" placeholder="you@business.com" autocomplete="email" style="flex:1;min-width:200px;padding:.7rem .9rem;border-radius:8px;border:none;font-size:1rem">
+        <button id="eafCapBtn" onclick="eafCapture()" style="padding:.7rem 1.2rem;border-radius:8px;border:none;background:#00BCD4;color:#0c2340;font-weight:700;font-size:1rem;cursor:pointer">Send it</button>
+      </div>
+      <p id="eafCapMsg" style="display:none;margin:.75rem 0 0;font-size:.9rem"></p>
+    </div>
+    <script>
+    async function eafCapture(){
+      var em=document.getElementById('eafCapEmail').value.trim();
+      var msg=document.getElementById('eafCapMsg'), btn=document.getElementById('eafCapBtn');
+      if(!em||em.indexOf('@')<0){msg.style.display='block';msg.style.color='#ffb4a2';msg.textContent='Please enter a valid email.';return;}
+      btn.disabled=true;btn.textContent='Sending…';
+      var ok=false;
+      for(var i=0;i<2&&!ok;i++){
+        try{
+          var r=await fetch('https://services.leadconnectorhq.com/hooks/k5gu12TNotD5eV866JKZ/webhook-trigger/b99341ed-f13c-4101-a3cb-8b908ec380ca',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,source:'free-build-'+location.pathname,tags:'free-build-lead,blog-capture',form:'blog-capture'})});
+          ok=r.ok;
+        }catch(e){}
+      }
+      msg.style.display='block';
+      if(ok){
+        msg.style.color='#9be7c4';msg.textContent="Done! Check your inbox in the next few minutes. 🔨";
+        document.getElementById('eafCapEmail').value='';btn.textContent='Sent ✓';
+        if(typeof fbq!=='undefined'){fbq('track','Lead',{content_name:'Free Build Capture',content_category:location.pathname});}
+      }else{
+        msg.style.color='#ffb4a2';msg.textContent="Hmm, that didn't go through — try again or email ronnie@easyaiflows.com";
+        btn.disabled=false;btn.textContent='Send it';
+      }
+    }
+    </script>
+
+  </article>
+
+  <footer>
+    <p>&copy; 2026 EasyAiFlows. All rights reserved. | <a href="../">Home</a> | <a href="./">Blog</a> | <a href="https://api.leadconnectorhq.com/widget/form/PQwWIbbL5y2v0pBMn3Oe" target="_blank">Book a Call</a></p>
+  </footer>
+
+</body>
+</html>
